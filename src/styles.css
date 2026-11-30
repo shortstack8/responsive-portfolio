@@ -1,6 +1,7 @@
 :root {
   --primary-color: #f5f1fe;
-  --secondary-color: #006400;
+  --secondary-color: #000080;
+  --button-color: #006400;
   --font-family-heading: "Playfair Display", serif;
   --font-family-body: "Poppins", sans-serif;
 }

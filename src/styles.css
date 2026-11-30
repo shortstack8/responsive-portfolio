@@ -1,15 +1,26 @@
-body {
-  background-color: #90ee90;
-}
-
 h1 {
   font-family: "Playfair Display", serif;
   font-weight: 700;
-  font-style: normal;
+  color: #006400;
 }
 
-p {
+h2 {
   font-family: "Poppins", sans-serif;
   font-weight: 500;
-  font-style: normal;
+  color: #006400;
+}
+
+.hero {
+  background-color: #e9faf6;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.btn {
+  background-color: #ffffff;
+  border: 1px solid #006400;
+  color: #006400;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
 }

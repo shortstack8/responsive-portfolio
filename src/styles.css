@@ -44,3 +44,9 @@ h1 {
   border-radius: 4px;
   text-decoration: none;
 }
+
+.btn-branding:hover {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border: 1px solid var(--secondary-color);
+}

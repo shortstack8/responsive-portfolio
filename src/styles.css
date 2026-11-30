@@ -1,26 +1,45 @@
-h1 {
-  font-family: "Playfair Display", serif;
-  font-weight: 700;
-  color: #006400;
+:root {
+  --primary-color: #f5f1fe;
+  --secondary-color: #006400;
+  --font-family-heading: "Playfair Display", serif;
+  --font-family-body: "Poppins", sans-serif;
 }
 
-h2 {
-  font-family: "Poppins", sans-serif;
-  font-weight: 500;
-  color: #006400;
+h1 {
+  font-family: var(--font-family-heading);
+  font-weight: 700;
+  font-size: 78px;
+  color: var(--secondary-color);
 }
 
 .hero {
-  background-color: #e9faf6;
+  background-color: var(--primary-color);
   text-align: center;
-  padding: 100px 20px;
+  padding: 160px 20px;
 }
 
-.btn {
-  background-color: #ffffff;
-  border: 1px solid #006400;
-  color: #006400;
-  padding: 10px 20px;
-  border-radius: 5px;
+.hero p {
+  font-family: var(--font-family-body);
+  font-weight: bold;
+  font-size: 30px;
+  margin: 0;
+  color: var(--secondary-color);
+}
+
+.hero h2 {
+  font-family: var(--font-family-body);
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 2;
+  color: var(--secondary-color);
+}
+
+.btn-branding {
+  font-size: 18px;
+  line-height: 27px;
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  padding: 15px 30px;
+  border-radius: 4px;
   text-decoration: none;
 }

@@ -1,5 +1,5 @@
 :root {
-  --primary-color: #f5f1fe;
+  --primary-color: #F9F7FE;
   --secondary-color: #000080;
   --button-color: #daa520;
   --font-family-heading: "Playfair Display", serif;
@@ -121,6 +121,13 @@ p {
   color: var(--secondary-color);
 }
 
+.work-inquiry-text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: auto 100px;
+}
+
 @media (max-width: 992px) {
   h1 {
     font-size: 52px;
@@ -133,5 +140,11 @@ p {
   .project-description {
     padding: 0;
     text-align: center;
+  }
+
+  .work-inquiry-text {
+    flex-direction: column;
+    text-align: center;
+    margin: auto 20px;
   }
 }

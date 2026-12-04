@@ -1,5 +1,5 @@
 :root {
-  --primary-color: #F9F7FE;
+  --primary-color: #f9f7fe;
   --secondary-color: #000080;
   --button-color: #daa520;
   --font-family-heading: "Playfair Display", serif;
@@ -124,6 +124,47 @@ p {
 .work-inquiry-text {
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  margin: auto 100px;
+}
+
+.email {
+  font-family: var(--font-family-body);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+.email:hover {
+  color: var(--button-color);
+}
+
+.fa-facebook,
+.fa-twitter,
+.fa-instagram {
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+}
+
+.fa-facebook:hover,
+.fa-twitter:hover,
+.fa-instagram:hover {
+  background-color: var(--button-color);
+}
+
+.footer {
+  margin-bottom: 80px;
+}
+
+.navbar-about {
+  background-color: #ffffff;
+}
+
+.hero-about {
+  display: flex;
   justify-content: space-between;
   margin: auto 100px;
 }

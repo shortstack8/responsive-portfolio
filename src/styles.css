@@ -109,7 +109,7 @@ p {
 
 .work-inquiry {
   background-color: var(--primary-color);
-  margin: 60px auto;
+  margin: 100px auto 60px auto;
   padding: 20px;
   border-radius: 20px;
 }
@@ -159,7 +159,11 @@ p {
   margin-bottom: 80px;
 }
 
-.navbar-about {
+.footer-all-pages {
+  margin-bottom: 30px;
+}
+
+.navbar-clear {
   background-color: #ffffff;
 }
 
@@ -173,6 +177,23 @@ p {
   border-radius: 20px;
 }
 
+.work-description {
+  padding: 310px 0px 50px 0px;
+}
+
+.work-project-title {
+  font-family: var(--font-family-body);
+  font-weight: bold;
+  font-size: 24px;
+  margin: 0;
+  color: var(--secondary-color);
+}
+
+.work-image {
+  border-radius: 20px;
+  padding: 5px;
+}
+
 @media (max-width: 992px) {
   h1 {
     font-size: 52px;
@@ -183,8 +204,13 @@ p {
   }
 
   .project-description {
-    padding: 0;
+    padding: 10px;
     text-align: center;
+  }
+
+  .work-inquiry {
+    margin-bottom: 20px;
+    margin-top: 10px;
   }
 
   .work-inquiry-text {
@@ -195,5 +221,14 @@ p {
 
   .about-photo {
     display: none;
+  }
+
+  .work-description {
+    text-align: center;
+    font-size: 38px;
+  }
+
+  .work-project-title {
+    font-size: 18px;
   }
 }

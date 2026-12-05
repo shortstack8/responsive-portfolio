@@ -194,6 +194,10 @@ p {
   padding: 5px;
 }
 
+.contact-description {
+  padding: 310px 0px 0px 0px;
+}
+
 @media (max-width: 992px) {
   h1 {
     font-size: 52px;
@@ -209,8 +213,7 @@ p {
   }
 
   .work-inquiry {
-    margin-bottom: 20px;
-    margin-top: 10px;
+    margin: 10px 0px 20px 0px;
   }
 
   .work-inquiry-text {
@@ -225,10 +228,16 @@ p {
 
   .work-description {
     text-align: center;
-    font-size: 38px;
+    font-size: 48px;
   }
 
   .work-project-title {
     font-size: 18px;
+  }
+
+  .contact-description {
+    text-align: center;
+    font-size: 48px;
+    margin-bottom: 30px;
   }
 }

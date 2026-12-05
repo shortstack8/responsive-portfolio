@@ -207,13 +207,13 @@ p {
     font-size: 44px;
   }
 
+  .hero {
+    padding: 100px 20px;
+  }
+
   .project-description {
     padding: 10px;
     text-align: center;
-  }
-
-  .work-inquiry {
-    margin: 10px 0px 20px 0px;
   }
 
   .work-inquiry-text {
@@ -239,5 +239,11 @@ p {
     text-align: center;
     font-size: 48px;
     margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 576px) {
+  .work-inquiry {
+    margin: 10px 0px 20px 0px;
   }
 }

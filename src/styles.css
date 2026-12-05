@@ -166,7 +166,17 @@ p {
 .hero-about {
   display: flex;
   justify-content: space-between;
-  margin: auto 100px;
+  margin: 200px 100px;
+}
+
+.about-description {
+  padding: 120px 160px 120px 0;
+}
+
+.about-image {
+  width: 50%;
+  height: 50%;
+  border-radius: 20px;
 }
 
 @media (max-width: 992px) {

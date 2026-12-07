@@ -73,6 +73,13 @@ h2 {
   color: var(--secondary-color);
 }
 
+h3 {
+  font-family: var(--font-family-heading);
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--secondary-color);
+}
+
 p {
   font-family: var(--font-family-body);
   font-weight: 500;
@@ -107,15 +114,26 @@ p {
   padding: 160px 0px;
 }
 
-.content-container h1 {
+.content h1 {
   font-size: 64px;
   line-height: 80px;
 }
 
-.content-container h2 {
+.content h2 {
   font-family: var(--font-family-body);
   font-size: 18px;
   line-height: 2;
+}
+
+.content h3 {
+  font-family: var(--font-family-body);
+  font-size: 24px;
+  line-height: 1.5;
+  margin: 20px 0px 0px;
+}
+
+.content p {
+  font-size: 14px;
 }
 
 .content {
@@ -221,21 +239,12 @@ p {
   border-radius: 20px;
 }
 
-.work-description {
-  padding: 310px 0px 50px 0px;
-}
-
 .work-project-title {
   font-family: var(--font-family-body);
   font-weight: bold;
   font-size: 24px;
   margin: 0;
   color: var(--secondary-color);
-}
-
-.work-image {
-  border-radius: 20px;
-  padding: 5px;
 }
 
 .contact-description {
@@ -255,9 +264,9 @@ p {
     padding: 100px 20px;
   }
 
-  .about-section {
+  .content {
     text-align: center;
-    padding: 50px 0px 0px 0px;
+    padding: 0px;
   }
 
   .project-description {

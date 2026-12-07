@@ -194,7 +194,7 @@ p {
   margin: auto 100px;
 }
 
-.email {
+.link {
   font-family: var(--font-family-body);
   font-weight: 500;
   font-size: 16px;
@@ -203,7 +203,7 @@ p {
   text-decoration: none;
 }
 
-.email:hover {
+.link:hover {
   color: var(--button-color);
 }
 

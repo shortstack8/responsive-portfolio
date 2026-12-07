@@ -247,6 +247,10 @@ p {
   color: var(--secondary-color);
 }
 
+.work-image {
+  border-radius: 20px;
+}
+
 .contact-description {
   padding: 310px 0px 0px 0px;
 }

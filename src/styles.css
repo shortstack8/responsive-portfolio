@@ -228,12 +228,6 @@ p {
 }
 
 .about-photo {
-  width: 100%;
-  height: auto;
-  border-radius: 20px;
-}
-
-.work-image {
   border-radius: 20px;
 }
 
@@ -263,7 +257,11 @@ p {
   .work-inquiry-box {
     flex-direction: column;
     text-align: center;
-    margin: 30px 0 0 0;
+    margin: 30px 0px 0px 0px;
+  }
+
+  .about-photo {
+    border-radius: 0px;
   }
 
   .work-description {
@@ -279,6 +277,12 @@ p {
     text-align: center;
     font-size: 48px;
     margin-bottom: 30px;
+  }
+
+  html,
+  body {
+    overflow-x: hidden;
+    max-width: 100%;
   }
 }
 
